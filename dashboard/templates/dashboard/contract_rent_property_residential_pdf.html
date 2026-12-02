@@ -3,12 +3,12 @@
 {% load contract_filters static %}
 <head>
 <meta charset="utf-8">
-<title>Contrato de Locação de Imóvel Residencial Urbano</title>
+<title>Contrato de Locação de Imóvel Residencial{% if fields.include_title_urban %} Urbano{% endif %}</title>
 <link rel="stylesheet" href="{% static 'base/css/my_styles.css' %}">
 </head>
 <body class="contract-pdf">
 
-    <h1 class="contract-title">CONTRATO DE LOCAÇÃO DE IMÓVEL RESIDENCIAL URBANO</h1>
+    <h1 class="contract-title">CONTRATO DE LOCAÇÃO DE IMÓVEL RESIDENCIAL{% if fields.include_title_urban %} URBANO{% endif %}</h1>
 
     <p>
         {% gender first_party_gender "LOCADOR (Proprietário)|LOCADORA (Proprietária)" %}:

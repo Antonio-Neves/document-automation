@@ -97,8 +97,8 @@ class ContractSalePropertyPartView(ContractPdfView):
     page_title = 'Parte de Imóvel'
 
 
-class ContractRentPropertyUrbanView(ContractPdfView):
-    template_name = 'dashboard/contract_rent_property_urban.html'
-    pdf_template_name = 'dashboard/contract_rent_property_urban_pdf.html'
-    pdf_filename_prefix = 'contract_rent_property_urban'
-    page_title = 'Locação de Imóvel Urbano'
+class ContractRentPropertyResidentialView(ContractPdfView):
+    template_name = 'dashboard/contract_rent_property_residential.html'
+    pdf_template_name = 'dashboard/contract_rent_property_residential_pdf.html'
+    pdf_filename_prefix = 'contract_rent_property_residential'
+    page_title = 'Locação de Imóvel Residencial'

@@ -5,9 +5,10 @@
 {% block body_content %}
 <form method="post" id="contract-form">
 {% csrf_token %}
-<div class="contract" id="contract-rent-property-urban">
+<div class="contract" id="contract-rent-property-residential">
 
-    <h1 class="contract-title">CONTRATO DE LOCAÇÃO DE IMÓVEL RESIDENCIAL URBANO</h1>
+    <h1 class="contract-title">CONTRATO DE LOCAÇÃO DE IMÓVEL RESIDENCIAL
+        <input type="checkbox" name="include_title_urban" value="1" class="contract-title-check"> URBANO</h1>
 
     <p>
         LOCADOR(A) (Proprietário(a)):<br>

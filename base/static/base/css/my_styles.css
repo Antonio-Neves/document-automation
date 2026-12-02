@@ -256,6 +256,11 @@
     margin-bottom: 18pt;
 }
 
+.contract .contract-title-check {
+    margin: 0 4px;
+    vertical-align: middle;
+}
+
 .contract p {
     margin: 0 0 12pt;
     text-align: left;

@@ -1,7 +1,7 @@
 from django.urls import path
 
 from .views import (
-    ContractRentPropertyUrbanView,
+    ContractRentPropertyResidentialView,
     ContractSalePropertyCompleteView,
     ContractSalePropertyDeedView,
     ContractSalePropertyPartView,
@@ -38,8 +38,8 @@ urlpatterns = [
         name='contract_sale_property_part',
     ),
     path(
-        'contract-rent-property-urban/',
-        ContractRentPropertyUrbanView.as_view(),
-        name='contract_rent_property_urban',
+        'contract-rent-property-residential/',
+        ContractRentPropertyResidentialView.as_view(),
+        name='contract_rent_property_residential',
     ),
 ]
